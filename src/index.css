@@ -10,15 +10,16 @@
 }
 
 :root {
-    --Slider-Background: linear-gradient(to right, hsl(6 100% 80%), hsl(335 100% 65%));
+    --Slider-Fill-Color: linear-gradient(to right, hsl(6 100% 80%), hsl(335 100% 65%));
+    --Slider-Background-Color: var(--Blue-950);
+    --Slider-Box-Shadow: 0px 0px 3px black;
     --Slider-Border-Radius: 10px;
-    --Slider-Height: 16px;
+    --Slider-Height: 12px;
     --Slider-Thumb-Color: var(--Blue-200);
-    --Slider-Thumb-Width: 10px;
+    --Slider-Thumb-Width: 8px;
     --Slider-Thumb-Height: var(--Slider-Thumb-Width);
-    --Slider-Cover-Color: gray;
-    --Slider-Thumb-Shadow: 0 0 3px black,
-        calc(9001px + var(--Slider-Thumb-Width)) 0 0 9000px var(--Slider-Cover-Color);
+    --Slider-Thumb-Shadow: 0 0 3px black;
+    --Slider-Thumb-Shadow-Right: calc(9000px + var(--Slider-Thumb-Width)) 0 0 9000px var(--Slider-Background-Color);
 
     --Blue-200: hsl(243, 100%, 93%);
     --Grayish-Blue: hsl(229, 7%, 55%);
@@ -52,32 +53,32 @@ input[type="range"] {
     height: var(--Slider-Height);
     background: transparent;
     width: 100px;
+    box-shadow: var(--Slider-Box-Shadow);
 }
 
-::-webkit-slider-runnable-track {
+input[type=range]::-webkit-slider-runnable-track {
     border-radius: var(--Slider-Border-Radius);
-    background-image: var(--Slider-Background);
+    background-image: var(--Slider-Fill-Color);
     height: var(--Slider-Height);
 }
 
-::-webkit-slider-thumb {
+input[type=range]::-webkit-slider-thumb {
     appearance: none;
-    margin-top: 3px;
+    margin-top: 2px;
     width: var(--Slider-Thumb-Width);
     height: var(--Slider-Thumb-Height);
     border-radius: 50%;
     background-color: var(--Slider-Thumb-Color);
-    box-shadow: var(--Slider-Thumb-Shadow);
+    box-shadow: var(--Slider-Thumb-Shadow), var(--Slider-Thumb-Shadow-Right);
 }
 
-
-::-moz-range-track {
+input[type=range]::-moz-range-track {
     border-radius: var(--Slider-Border-Radius);
-    background-image: var(--Slider-Background);
+    background-color: var(--Slider-Background-Color);
     height: var(--Slider-Height);
 }
 
-::-moz-range-thumb {
+input[type=range]::-moz-range-thumb {
     appearance: none;
     width: var(--Slider-Thumb-Width);
     height: var(--Slider-Thumb-Height);
@@ -86,6 +87,14 @@ input[type="range"] {
     box-shadow: var(--Slider-Thumb-Shadow);
     border: 0;
 }
+
+input[type=range]::-moz-range-progress {
+    height: 100%;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    background-image: var(--Slider-Fill-Color);
+}
+
 
 /* content
 -------------------------------------------------------------------------*/
