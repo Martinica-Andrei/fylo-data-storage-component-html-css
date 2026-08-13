@@ -217,6 +217,7 @@ input[type=range]::-moz-range-progress {
 
     .content {
         flex-direction: row;
+        align-items: flex-end;
         justify-content: center;
         gap: 30px;
     }
