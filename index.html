@@ -18,28 +18,35 @@
 </head>
 
 <body>
+  <div class="content">
+    <div class="box main-box">
+      <img class="logo" src="images/logo.svg" alt="Fylo">
+      <div class="images">
+        <img class="icon" src="images/icon-document.svg" alt="">
+        <img class="icon" src="images/icon-folder.svg" alt="">
+        <img class="icon upload-img" src="images/icon-upload.svg" alt="">
+      </div>
+    </div>
 
-  <div class="main-box">
-    <img src="images/logo.svg" alt="Fylo">
-    <img src="images/icon-document.svg" alt="">
-    <img src="images/icon-folder.svg" alt="">
-    <img src="images/icon-upload.svg" alt="">
+    <div class="box storage-box">
+      <p>
+        You've used <b>815</b> GB of your storage
+      </p>
+
+      <div class="storage-range-container">
+        <input type="range" aria-label="Storage gb">
+        <p class="storage-min-max">
+          <b>0 GB</b>
+          <b>1000 GB</b>
+        </p>
+      </div>
+
+      <p class="popup">
+        185 GB Left
+      </p>
+    </div>
+
   </div>
-
-  <p>
-    You've used 815 GB of your storage
-  </p>
-
-  <input type="range" aria-label="Storage gb">
-  <p>
-    <span>0 GB</span>
-    <span>1000 GB</span>
-  </p>
-
-  <p class="popup">
-    185 GB Left
-  </p>
-
 </body>
 
 </html>
