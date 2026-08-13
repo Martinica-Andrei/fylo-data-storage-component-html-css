@@ -46,13 +46,13 @@ body {
 }
 
 input[type="range"] {
+    display: inline-block;
     appearance: none;
     overflow: hidden;
     cursor: pointer;
     border-radius: var(--Slider-Border-Radius);
     height: var(--Slider-Height);
     background: transparent;
-    width: 100px;
     box-shadow: var(--Slider-Box-Shadow);
 }
 
@@ -148,10 +148,10 @@ input[type=range]::-moz-range-progress {
     border-radius: 10px;
     color: var(--Blue-200);
     font-size: 0.9rem;
-    padding: 25px 15px;
+    padding: 25px 20px;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 15px;
     align-items: center;
 }
 
@@ -160,7 +160,11 @@ input[type=range]::-moz-range-progress {
     flex-direction: column;
     align-items: center;
     width: 100%;
-    max-width: 300px;
+    gap: 5px;
+}
+
+.storage-range {
+    width: 100%;
 }
 
 .storage-min-max {
