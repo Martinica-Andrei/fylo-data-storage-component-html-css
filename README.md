@@ -20,11 +20,10 @@ Users should be able to:
 ### Screenshot
 
 ![](./screenshot.png)
+
 ### Links
 
 - [Live Site](https://martinica-andrei.github.io/fylo-data-storage-component-html-css/)
-
-## My process
 
 ### Built with
 
