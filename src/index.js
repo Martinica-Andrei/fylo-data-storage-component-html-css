@@ -7,7 +7,6 @@ const storageRange = $("#storage-range");
 
 minGb.innerText = storageRange.min;
 maxGb.innerText = storageRange.max;
-const gbRange = storageRange.max - storageRange.min;
 
 const gbChanged = (e) => {
     updateGb(e.target);
@@ -16,7 +15,7 @@ const gbChanged = (e) => {
 const updateGb = (inputRange) => {
     const value = inputRange.value;
 
-    gbLeft.innerText = gbRange - value;
+    gbLeft.innerText = inputRange.max - value;
     gbUsed.innerText = value;
 }
 
