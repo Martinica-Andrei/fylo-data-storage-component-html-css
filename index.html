@@ -30,23 +30,26 @@
 
     <div class="box storage-box">
       <p class="usage-message">
-        You've used <b>815</b> GB of your storage
+        You've used <b id="gb-used"></b> <b>GB</b> of your storage
       </p>
 
       <div class="storage-range-container">
-        <input class="storage-range" type="range" aria-label="Storage gb">
+        <input id="storage-range" class="storage-range" type="range" aria-label="Storage gb" min="0" max="1000" onchange="gbChanged(event)">
         <p class="storage-min-max">
-          <b>0 GB</b>
-          <b>1000 GB</b>
+          <b><span id="min-gb"></span> GB</b>
+          <b><span id="max-gb"></span> GB</b>
         </p>
       </div>
 
       <p class="popup">
-        <b>185</b> <span>GB Left</span>
+        <b id="gb-left"></b> <span>GB Left</span>
       </p>
     </div>
 
   </div>
+
+  <script src="src/index.js">
+  </script>
 </body>
 
 </html>
